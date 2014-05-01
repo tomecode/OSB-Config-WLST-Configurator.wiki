@@ -1,8 +1,7 @@
 ## Introduction
 
-
 The OSB-Config-WLST-Configurator is a simple the WLST script that contains several features for a more detailed customization of SBConfig Jar file, before deploying to the OSB. The WLST script to read existing SBConfig jar and modify (customize) it according to the settings in the properties and generate a new SBConfig JAR. The WLST script allow you change e.g.: enpoint URI, enable or disble transactions, transport level security, etc.
-![OSB-Config-WLST-Configurator](http://osb-wlst-customization.googlecode.com/svn/wiki/osbWlstCustomizer.png)
+![OSB-Config-WLST-Configurator](https://osb-wlst-customization.googlecode.com/svn/wiki/osbWlstCustomizer.png)
 
 **OSB-Config-WLST-Configurator supports customization of the following OSB resources:**
 * Proxy Service
@@ -98,7 +97,7 @@ SB_CUSTOMIZATOR={
 
 How to run...
 ```
-$osb-wlst-customizator-Home/osbCustomizer.sh sample01/sample01.propertie
+$osb-wlst-customizator-Home/osbCustomizer.sh sample01/sample01.properties
 ```
 Sample Configuration File...
 
@@ -138,7 +137,7 @@ SB_CUSTOMIZATOR={
 
 How to run...
 ```
-$osb-wlst-customizator-Home/osbCustomizer.sh sample02/sample02.propertie
+$osb-wlst-customizator-Home/osbCustomizer.sh sample02/sample02.properties
 ```
 Sample Configuration File...
 
@@ -182,7 +181,7 @@ SB_CUSTOMIZATOR={
 
 How to run...
 ```
-$osb-wlst-customizator-Home/osbCustomizer.sh sample03/sample03.propertie
+$osb-wlst-customizator-Home/osbCustomizer.sh sample03/sample03.properties
 ```
 Sample Configuration File...
 
@@ -226,7 +225,7 @@ SB_CUSTOMIZATOR={
 
 How to run...
 ```
-$osb-wlst-customizator-Home/osbCustomizer.sh sample04/sample04.propertie
+$osb-wlst-customizator-Home/osbCustomizer.sh sample04/sample04.properties
 ```
 Sample Configuration File...
 
@@ -269,7 +268,7 @@ SB_CUSTOMIZATOR={
 
 How to run...
 ```
-$osb-wlst-customizator-Home/osbCustomizer.sh sample05/sample05.propertie
+$osb-wlst-customizator-Home/osbCustomizer.sh sample05/sample05.properties
 ```
 Sample Configuration File...
 
@@ -365,7 +364,7 @@ SB_CUSTOMIZATOR={
 
 How to run...
 ```
-$osb-wlst-customizator-Home/osbCustomizer.sh sample06/sample06.propertie
+$osb-wlst-customizator-Home/osbCustomizer.sh sample06/sample06.properties
 ```
 Sample Configuration File...
 
@@ -404,7 +403,7 @@ SB_CUSTOMIZATOR={
 
 How to run...
 ```
-$osb-wlst-customizator-Home/osbCustomizer.sh sample07/sample07.propertie
+$osb-wlst-customizator-Home/osbCustomizer.sh sample07/sample07.properties
 ```
 Sample Configuration File...
 
@@ -447,7 +446,7 @@ SB_CUSTOMIZATOR={
 
 How to run...
 ```
-$osb-wlst-customizator-Home/osbCustomizer.sh sample08/sample08.propertie
+$osb-wlst-customizator-Home/osbCustomizer.sh sample08/sample08.properties
 ```
 Sample Configuration File...
 
@@ -500,7 +499,7 @@ SB_CUSTOMIZATOR={
 
 How to run...
 ```
-$osb-wlst-customizator-Home/osbCustomizer.sh sample09/sample09.propertie
+$osb-wlst-customizator-Home/osbCustomizer.sh sample09/sample09.properties
 ```
 Sample Configuration File...
 
@@ -556,7 +555,7 @@ SB_CUSTOMIZATOR={
 
 How to run...
 ```
-$osb-wlst-customizator-Home/osbCustomizer.sh sample10/sample10.propertie
+$osb-wlst-customizator-Home/osbCustomizer.sh sample10/sample10.properties
 ```
 Sample Configuration File...
 
@@ -596,7 +595,7 @@ SB_CUSTOMIZATOR={
 
 How to run...
 ```
-$osb-wlst-customizator-Home/osbCustomizer.sh sample11/sample11.propertie
+$osb-wlst-customizator-Home/osbCustomizer.sh sample11/sample11.properties
 ```
 Sample Configuration File...
 
@@ -639,7 +638,7 @@ SB_CUSTOMIZATOR={
 
 How to run...
 ```
-$osb-wlst-customizator-Home/osbCustomizer.sh sample12/sample12.propertie
+$osb-wlst-customizator-Home/osbCustomizer.sh sample12/sample12.properties
 ```
 Sample Configuration File...
 
@@ -686,7 +685,7 @@ SB_CUSTOMIZATOR={
 
 How to run...
 ```
-$osb-wlst-customizator-Home/osbCustomizer.sh sample13/sample13.propertie
+$osb-wlst-customizator-Home/osbCustomizer.sh sample13/sample13.properties
 ```
 Sample Configuration File...
 
@@ -723,7 +722,7 @@ SB_CUSTOMIZATOR={
 
 How to run...
 ```
-$osb-wlst-customizator-Home/osbCustomizer.sh sample14/sample14.propertie
+$osb-wlst-customizator-Home/osbCustomizer.sh sample14/sample14.properties
 ```
 Sample Configuration File...
 
@@ -781,7 +780,7 @@ SB_CUSTOMIZATOR={
 
 How to run...
 ```
-$osb-wlst-customizator-Home/osbCustomizer.sh sample15/sample15.propertie
+$osb-wlst-customizator-Home/osbCustomizer.sh sample15/sample15.properties
 ```
 Sample Configuration File...
 
@@ -831,7 +830,7 @@ SB_CUSTOMIZATOR={
 
 How to run...
 ```
-$osb-wlst-customizator-Home/osbCustomizer.sh sample16/sample16.propertie
+$osb-wlst-customizator-Home/osbCustomizer.sh sample16/sample16.properties
 ```
 Sample Configuration File...
 
@@ -881,7 +880,7 @@ SB_CUSTOMIZATOR={
 
 How to run...
 ```
-$osb-wlst-customizator-Home/osbCustomizer.sh sample17/sample17.propertie
+$osb-wlst-customizator-Home/osbCustomizer.sh sample17/sample17.properties
 ```
 Sample Configuration File...
 
@@ -931,7 +930,7 @@ SB_CUSTOMIZATOR={
 
 How to run...
 ```
-$osb-wlst-customizator-Home/osbCustomizer.sh sample18/sample18.propertie
+$osb-wlst-customizator-Home/osbCustomizer.sh sample18/sample18.properties
 ```
 Sample Configuration File...
 
@@ -984,7 +983,7 @@ SB_CUSTOMIZATOR={
 
 How to run...
 ```
-$osb-wlst-customizator-Home/osbCustomizer.sh sample19/sample19.propertie
+$osb-wlst-customizator-Home/osbCustomizer.sh sample19/sample19.properties
 ```
 Sample Configuration File...
 
@@ -1040,7 +1039,7 @@ SB_CUSTOMIZATOR={
 
 How to run...
 ```
-$osb-wlst-customizator-Home/osbCustomizer.sh sample20/sample20.propertie
+$osb-wlst-customizator-Home/osbCustomizer.sh sample20/sample20.properties
 ```
 Sample Configuration File...
 
