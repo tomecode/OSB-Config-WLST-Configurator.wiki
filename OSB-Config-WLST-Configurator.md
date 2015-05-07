@@ -34,6 +34,7 @@ The OSB-Config-WLST-Configurator is a simple the WLST script that contains sever
 
 * Download and unzip the latest version of the OSB-Config-WLST-Configurator to ```$osb-wlst-customizator-Home```.
 * Setup WLS and OSB home in the ```$osb-wlst-customizator-Home/osbCustomizer.cmd``` (or ```osbCustomizer.sh```).
+* Run ```setWLSEnv.cmd``` (Windows) or ```setWLSEnv.sh``` (Linux) in $WLS_HOME/server/bin before use.
 
 ## How To Use:
 **_On windows:_**
